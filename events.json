@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:12:15.583555+00:00",
+ "updated": "2026-11-30T21:48:08.329151+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -122,27 +122,15 @@
    "notime": true
   },
   {
-   "id": "8b9092b4e512",
-   "title": "ED MOTTA QUARTETO",
+   "id": "95d710e22799",
+   "title": "TEARS FOR FEARS EXPERIENCE",
    "category": "Show",
    "venue": "Blue Note São Paulo",
    "start": "2026-12-05T20:00:00-03:00",
    "price": null,
-   "url": "https://bluenotesp.com/shows/ed-motta-quarteto-05dez/",
+   "url": "https://bluenotesp.com/shows/tears-for-fears-experience-2/",
    "end": "2026-12-05T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/09/12-Site-Blue-Note-SP-400x480px_EdMotta.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "74c793b2dbfb",
-   "title": "ED MOTTA QUARTETO",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-05T22:30:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/ed-motta-quarteto-05dez/",
-   "end": "2026-12-06T00:00:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/09/12-Site-Blue-Note-SP-400x480px_EdMotta.webp",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_TFF.webp",
    "source": "Blue Note SP"
   },
   {
@@ -604,6 +592,18 @@
    "url": "https://www.ticketmaster.com.br/event/venda-geral-foo-fighters-sao-paulo",
    "image": "https://s1.ticketm.net/dam/a/bc0/8341ed56-92be-4c3a-a4d2-7f1e76f09bc0_CUSTOM.jpg",
    "source": "Ticketmaster SP"
+  },
+  {
+   "id": "42a3267297e5",
+   "title": "Frequências: Bixiga 70 + Nomade Orquestra",
+   "category": "Música",
+   "venue": "Casa Natura Musical",
+   "start": "2027-02-25T12:00:00-03:00",
+   "price": null,
+   "url": "https://bileto.sympla.com.br/event/130853/d/431688",
+   "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/11/BIXIGA-70-NOMADE-ORQUESTRA_site-miniatura-1024x1024.jpg",
+   "source": "Casa Natura Musical",
+   "notime": true
   },
   {
    "id": "0928dafa21cf",
