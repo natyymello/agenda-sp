@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:13:30.288099+00:00",
+ "updated": "2026-12-01T22:33:57.644109+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -590,7 +590,7 @@
    "start": "2027-02-20T23:00:00Z",
    "price": null,
    "url": "https://www.ticketmaster.com.br/event/venda-geral-foo-fighters-sao-paulo",
-   "image": "https://s1.ticketm.net/dam/a/bc0/8341ed56-92be-4c3a-a4d2-7f1e76f09bc0_CUSTOM.jpg",
+   "image": "https://s1.ticketm.net/dam/a/25a/909bcff8-e167-43c9-9dfa-24e77f1af25a_CUSTOM.jpg",
    "source": "Ticketmaster SP"
   },
   {
@@ -638,6 +638,18 @@
    "url": "https://www.ticket360.com.br/evento/34501/ingressos-para-fabio-jr",
    "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/11/EU_MINI_FabioJr_27.webp",
    "source": "Espaço Unimed"
+  },
+  {
+   "id": "bd67325958fa",
+   "title": "Frequências: Jambu + Bad Luv",
+   "category": "Show",
+   "venue": "Casa Natura Musical",
+   "start": "2027-02-28T12:00:00-03:00",
+   "price": null,
+   "url": "https://bileto.sympla.com.br/event/130849/d/431665",
+   "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/12/JAMBU-BAD-LUV_site-miniatura-1024x1024.jpg",
+   "source": "Casa Natura Musical",
+   "notime": true
   },
   {
    "id": "6d695d4d3e79",
@@ -949,6 +961,17 @@
    "source": "Espaço Unimed"
   },
   {
+   "id": "b6c8f467608b",
+   "title": "Daniel Boaventura",
+   "category": "Show",
+   "venue": "Tokio Marine Hall",
+   "start": "2027-05-08T21:00:00-03:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/daniel-boaventura-tokio-marine-hall?utm_source=SITE_TMH&utm_campaign=DanielBoa",
+   "image": "https://www.tokiomarinehall.com.br/wp-content/uploads/2026/12/destaque_st_dani27.jpg",
+   "source": "Tokio Marine Hall"
+  },
+  {
    "id": "ZFIMVHtnMZ17aFJk",
    "title": "Criolo: Nó na Orelha 15 Anos | São Paulo",
    "category": "Show",
@@ -1068,6 +1091,17 @@
    "url": "https://www.ticketmaster.com.br/event/vg-hilary-duff-data-extra",
    "image": "https://s1.ticketm.net/dam/a/79d/8bcf830c-6388-4fad-b488-75ade6e3179d_CUSTOM.jpg",
    "source": "Ticketmaster SP"
+  },
+  {
+   "id": "ef9dea4a4cc3",
+   "title": "Stewart Copeland",
+   "category": "Show",
+   "venue": "Espaço Unimed",
+   "start": "2027-10-14T21:00:00-03:00",
+   "price": null,
+   "url": "https://www.espacounimed.com.br/show/stewart-copeland/",
+   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/EU_MINI_SC_27.webp",
+   "source": "Espaço Unimed"
   },
   {
    "id": "ZFIMVHtnMZauQt",
