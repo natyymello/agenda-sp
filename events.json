@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:08:50.468149+00:00",
+ "updated": "2026-12-02T22:41:06.377177+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -28,18 +28,6 @@
    "end": "2026-12-06T12:00:00-03:00"
   },
   {
-   "id": "f9dde509b946",
-   "title": "SÓ PEDRADA MUSICAL &#8211; SIM SP",
-   "category": "Teatro",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-02T21:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/so-pedrada-musical-sim-sp/",
-   "end": "2026-12-02T22:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Pedrada.webp",
-   "source": "Blue Note SP"
-  },
-  {
    "id": "dcf13d43a66c",
    "title": "FUTURA &#8211; SIM SP",
    "category": "Show",
@@ -49,6 +37,18 @@
    "url": "https://bluenotesp.com/shows/futura-sim-sp/",
    "end": "2026-12-02T22:30:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Futura.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "f9dde509b946",
+   "title": "SÓ PEDRADA MUSICAL &#8211; SIM SP",
+   "category": "Teatro",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-02T21:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/so-pedrada-musical-sim-sp/",
+   "end": "2026-12-02T22:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Pedrada.webp",
    "source": "Blue Note SP"
   },
   {
@@ -122,15 +122,27 @@
    "notime": true
   },
   {
-   "id": "95d710e22799",
-   "title": "TEARS FOR FEARS EXPERIENCE",
+   "id": "8b9092b4e512",
+   "title": "ED MOTTA QUARTETO",
    "category": "Show",
    "venue": "Blue Note São Paulo",
    "start": "2026-12-05T20:00:00-03:00",
    "price": null,
-   "url": "https://bluenotesp.com/shows/tears-for-fears-experience-2/",
+   "url": "https://bluenotesp.com/shows/ed-motta-quarteto-05dez/",
    "end": "2026-12-05T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_TFF.webp",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/09/12-Site-Blue-Note-SP-400x480px_EdMotta.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "74c793b2dbfb",
+   "title": "ED MOTTA QUARTETO",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-05T22:30:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/ed-motta-quarteto-05dez/",
+   "end": "2026-12-06T00:00:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/09/12-Site-Blue-Note-SP-400x480px_EdMotta.webp",
    "source": "Blue Note SP"
   },
   {
@@ -386,6 +398,18 @@
    "url": "https://www.espacounimed.com.br/show/bloco-do-silva/",
    "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/11/EU_MINI_BlocodoSilva_27.webp",
    "source": "Espaço Unimed"
+  },
+  {
+   "id": "c3058d3744a2",
+   "title": "Explode Coração",
+   "category": "Show",
+   "venue": "Casa Natura Musical",
+   "start": "2027-01-22T12:00:00-03:00",
+   "price": null,
+   "url": "https://bileto.sympla.com.br/event/130950/d/432191",
+   "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/12/EXPLODE-CORACAO_site-miniatura-1024x1024.jpg",
+   "source": "Casa Natura Musical",
+   "notime": true
   },
   {
    "id": "b2381364c0e5",
@@ -796,6 +820,17 @@
    "source": "Ticketmaster SP"
   },
   {
+   "id": "d341f8ad9c95",
+   "title": "Simone",
+   "category": "Show",
+   "venue": "Tokio Marine Hall",
+   "start": "2027-03-20T21:00:00-03:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/simone-tokio-marine-hall?utm_source=SITE_TMH&utm_campaign=Simone",
+   "image": "https://www.tokiomarinehall.com.br/wp-content/uploads/2026/12/destaque_st_Simone.jpg",
+   "source": "Tokio Marine Hall"
+  },
+  {
    "id": "ZFIMVHtnMZ17kKvK",
    "title": "Lollapalooza Brasil 2027",
    "category": "Show",
@@ -961,6 +996,17 @@
    "source": "Espaço Unimed"
   },
   {
+   "id": "1e5c9412aa5b",
+   "title": "Milsinho Toque Dez e Netto Brito",
+   "category": "Show",
+   "venue": "Espaço Unimed",
+   "start": "2027-04-20T22:00:00-03:00",
+   "price": null,
+   "url": "https://www.espacounimed.com.br/show/milsinho-toque-dez-e-netto-brito/",
+   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/EU_MINI_Toque_27.webp",
+   "source": "Espaço Unimed"
+  },
+  {
    "id": "b6c8f467608b",
    "title": "Daniel Boaventura",
    "category": "Show",
@@ -981,6 +1027,17 @@
    "url": "https://www.ticketmaster.com.br/event/venda-geral-criolo-sao-paulo",
    "image": "https://s1.ticketm.net/dam/c/80b/f3cd8d24-c3ae-4fa0-b4bc-1ba99f9b380b_106091_CUSTOM.jpg",
    "source": "Ticketmaster SP"
+  },
+  {
+   "id": "e8cbe6e1b181",
+   "title": "Starship",
+   "category": "Show",
+   "venue": "Espaço Unimed",
+   "start": "2027-05-13T21:30:00-03:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/starship-featuring-mickey-thomas-sao-paulo",
+   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/EU_MINI_Starship_27.webp",
+   "source": "Espaço Unimed"
   },
   {
    "id": "07ff0e802552",
