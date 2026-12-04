@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:56:54.950411+00:00",
+ "updated": "2026-12-04T17:43:19.875876+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -158,6 +158,19 @@
    "notime": true
   },
   {
+   "id": "228aae900b70",
+   "title": "Quarteto na Biblioteca Brasiliana",
+   "category": "Música",
+   "venue": "Outros",
+   "start": "2026-12-11T12:00:00-03:00",
+   "price": "Grátis",
+   "url": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
+   "image": null,
+   "source": "Theatro Municipal SP",
+   "notime": true,
+   "end": "2026-12-09T12:00:00-03:00"
+  },
+  {
    "id": "fa0669568bfb",
    "title": "Tarsila, a brasileira",
    "category": "Música",
@@ -285,18 +298,6 @@
    "url": "https://www.ticketmaster.com.br/event/ozzmosis-the-cavern-club",
    "image": "https://s1.ticketm.net/dam/a/fe2/4dea843f-9d27-42d1-a4c7-4124cc69cfe2_CUSTOM.jpg",
    "source": "Ticketmaster SP"
-  },
-  {
-   "id": "2452c69eb7df",
-   "title": "Balé da Cidade no CCSP – Laboratório de Criação",
-   "category": "Dança",
-   "venue": "Outros",
-   "start": "2026-12-19T12:00:00-03:00",
-   "price": "Grátis",
-   "url": "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-lab-c/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true
   },
   {
    "id": "ZFIMVHtnMZ17aKuf",
@@ -1062,6 +1063,28 @@
    "source": "Ticketmaster SP"
   },
   {
+   "id": "ZFIMVHtnMZ17ag7x",
+   "title": "Sandy e Junior | São Paulo",
+   "category": "Show",
+   "venue": "Allianz Parque",
+   "start": "2027-07-01T22:30:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+   "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
+   "id": "ZFIMVHtnMZ17ag33",
+   "title": "Sandy e Junior | São Paulo",
+   "category": "Show",
+   "venue": "Allianz Parque",
+   "start": "2027-07-03T22:30:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+   "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
    "id": "ZFIMVHtnMZ17Ft06",
    "title": "Rolex 6 Horas de São Paulo 2027",
    "category": "Outros",
@@ -1070,6 +1093,17 @@
    "price": null,
    "url": "https://www.ticketmaster.com.br/event/fiawecsaopaulo",
    "image": "https://s1.ticketm.net/dam/c/093/c74cfd95-af21-4e64-9f85-47677b951093_105651_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
+   "id": "ZFIMVHtnMZ17ag34",
+   "title": "Sandy e Junior | São Paulo",
+   "category": "Show",
+   "venue": "Allianz Parque",
+   "start": "2027-07-09T22:30:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+   "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
    "source": "Ticketmaster SP"
   },
   {
@@ -1092,6 +1126,39 @@
    "price": null,
    "url": "https://www.ticketmaster.com.br/event/fiawecsaopaulo",
    "image": "https://s1.ticketm.net/dam/c/093/c74cfd95-af21-4e64-9f85-47677b951093_105651_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
+   "id": "ZFIMVHtnMZ17ag3p",
+   "title": "Sandy e Junior | São Paulo",
+   "category": "Show",
+   "venue": "Allianz Parque",
+   "start": "2027-07-11T22:30:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+   "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
+   "id": "ZFIMVHtnMZ17ag39",
+   "title": "Sandy e Junior | São Paulo",
+   "category": "Show",
+   "venue": "Allianz Parque",
+   "start": "2027-07-23T22:30:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+   "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
+   "id": "ZFIMVHtnMZ17ag3_",
+   "title": "Sandy e Junior | São Paulo",
+   "category": "Show",
+   "venue": "Allianz Parque",
+   "start": "2027-07-25T22:30:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+   "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
    "source": "Ticketmaster SP"
   },
   {
