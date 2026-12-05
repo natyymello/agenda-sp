@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:43:19.875876+00:00",
+ "updated": "2026-12-05T02:45:50.095593+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -26,30 +26,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2026-12-06T12:00:00-03:00"
-  },
-  {
-   "id": "ded816abf205",
-   "title": "QUIMBARÁ",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-04T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/quimbara-buena-vista-social-club/",
-   "end": "2026-12-04T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_BuenaVista.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "554d5d19c9dc",
-   "title": "QUIMBARÁ",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-04T22:30:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/quimbara-toca-bad-bunny/",
-   "end": "2026-12-05T00:00:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_BadBunny.webp",
-   "source": "Blue Note SP"
   },
   {
    "id": "ZFIMVHtnMZ17abFd",
@@ -144,6 +120,30 @@
    "url": "https://www.ticket360.com.br/evento/33543/ingressos-para-mauricio-manieri-classics-tour-inesquecivel",
    "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/06/EU_MINI_MM.26.webp",
    "source": "Espaço Unimed"
+  },
+  {
+   "id": "218daebc0cf8",
+   "title": "TRIBUTO A JOHN COLTRANE &#8211; A LOVE SUPREME",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-08T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/tributo-a-john-coltrane-a-love-supreme-musicman-jazz/",
+   "end": "2026-12-08T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/06/Show_DEZ08_TributoJohnColtrane.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "9273b42ac0ad",
+   "title": "FRANCESCA TANDOI",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-09T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/francesca-tandoi/",
+   "end": "2026-12-09T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Tandoi.webp",
+   "source": "Blue Note SP"
   },
   {
    "id": "6fa048b6199d",
@@ -942,8 +942,8 @@
    "source": "Espaço Unimed"
   },
   {
-   "id": "37cbe82cb9fa",
-   "title": "Rick Wakeman",
+   "id": "c5aafcd102d7",
+   "title": "RICK WAKEMAN - The  keyboard wizard from yes",
    "category": "Show",
    "venue": "Tokio Marine Hall",
    "start": "2027-04-15T21:00:00-03:00",
