@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:45:50.095593+00:00",
+ "updated": "2026-12-05T17:44:52.229363+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -26,17 +26,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2026-12-06T12:00:00-03:00"
-  },
-  {
-   "id": "ZFIMVHtnMZ17abFd",
-   "title": "Hey Jude: Especial Revolver Na Íntegra | The Cavern Club",
-   "category": "Show",
-   "venue": "The Cavern Club",
-   "start": "2026-12-05T00:30:00Z",
-   "price": null,
-   "url": "https://www.ticketmaster.com.br/event/hey-jude-especial-revolver-na-integra-the-cavern-club",
-   "image": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_CUSTOM.jpg",
-   "source": "Ticketmaster SP"
   },
   {
    "id": "2807b872d2e2",
