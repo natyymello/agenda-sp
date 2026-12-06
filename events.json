@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:03:51.096407+00:00",
+ "updated": "2026-12-06T17:39:47.425561+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -275,6 +275,18 @@
    "url": "https://www.ticketmaster.com.br/event/ozzmosis-the-cavern-club",
    "image": "https://s1.ticketm.net/dam/a/fe2/4dea843f-9d27-42d1-a4c7-4124cc69cfe2_CUSTOM.jpg",
    "source": "Ticketmaster SP"
+  },
+  {
+   "id": "2452c69eb7df",
+   "title": "Balé da Cidade no CCSP – Laboratório de Criação",
+   "category": "Dança",
+   "venue": "Outros",
+   "start": "2026-12-19T12:00:00-03:00",
+   "price": "Grátis",
+   "url": "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-lab-c/",
+   "image": null,
+   "source": "Theatro Municipal SP",
+   "notime": true
   },
   {
    "id": "ZFIMVHtnMZ17aKuf",
