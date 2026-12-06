@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:44:52.229363+00:00",
+ "updated": "2026-12-06T02:03:51.096407+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -26,54 +26,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2026-12-06T12:00:00-03:00"
-  },
-  {
-   "id": "2807b872d2e2",
-   "title": "Puro Suco",
-   "category": "Show",
-   "venue": "Casa Natura Musical",
-   "start": "2026-12-05T12:00:00-03:00",
-   "price": null,
-   "url": "https://bileto.sympla.com.br/event/129361/d/424979",
-   "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/11/PURO-SUCO_site-miniatura-1024x1024.jpg",
-   "source": "Casa Natura Musical",
-   "notime": true
-  },
-  {
-   "id": "8b9092b4e512",
-   "title": "ED MOTTA QUARTETO",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-05T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/ed-motta-quarteto-05dez/",
-   "end": "2026-12-05T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/09/12-Site-Blue-Note-SP-400x480px_EdMotta.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "95d710e22799",
-   "title": "TEARS FOR FEARS EXPERIENCE",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-05T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/tears-for-fears-experience-2/",
-   "end": "2026-12-05T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_TFF.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "74c793b2dbfb",
-   "title": "ED MOTTA QUARTETO",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-05T22:30:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/ed-motta-quarteto-05dez/",
-   "end": "2026-12-06T00:00:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/09/12-Site-Blue-Note-SP-400x480px_EdMotta.webp",
-   "source": "Blue Note SP"
   },
   {
    "id": "c1ed1ed85cfc",
@@ -135,6 +87,18 @@
    "source": "Blue Note SP"
   },
   {
+   "id": "2be23f15e9c2",
+   "title": "CLEMENTE",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-09T22:30:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/clemente-50-anos-de-rock-e-resistencia/",
+   "end": "2026-12-10T00:00:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Clemente.webp",
+   "source": "Blue Note SP"
+  },
+  {
    "id": "6fa048b6199d",
    "title": "Movimento Imprevisto: Dança e cordas",
    "category": "Música",
@@ -145,6 +109,30 @@
    "image": null,
    "source": "Theatro Municipal SP",
    "notime": true
+  },
+  {
+   "id": "77b62e5a90e3",
+   "title": "TRIBUTO VINCE GUARALDI &#8211; A CHARLIE BROWN CHRISTMAS",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-10T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/tributo-vince-guaraldi-a-charlie-brown-christmas/",
+   "end": "2026-12-10T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Vince.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "5e02618d6806",
+   "title": "TRIBUTO VINCE GUARALDI &#8211; A CHARLIE BROWN CHRISTMAS",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-10T22:30:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/tributo-vince-guaraldi-a-charlie-brown-christmas/",
+   "end": "2026-12-11T00:00:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Vince.webp",
+   "source": "Blue Note SP"
   },
   {
    "id": "228aae900b70",
