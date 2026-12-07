@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:39:47.425561+00:00",
+ "updated": "2026-12-07T02:15:36.330921+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -13,54 +13,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2027-01-23T12:00:00-03:00"
-  },
-  {
-   "id": "69e38db76c69",
-   "title": "Ópera Os Pescadores de Pérolas, de Georges Bizet",
-   "category": "Música",
-   "venue": "Theatro Municipal",
-   "start": "2026-11-27T12:00:00-03:00",
-   "price": null,
-   "url": "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true,
-   "end": "2026-12-06T12:00:00-03:00"
-  },
-  {
-   "id": "c1ed1ed85cfc",
-   "title": "Nina Oliveira",
-   "category": "Forró",
-   "venue": "Casa Natura Musical",
-   "start": "2026-12-06T12:00:00-03:00",
-   "price": null,
-   "url": "https://bileto.sympla.com.br/event/127940/d/418823",
-   "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/10/NINA-OLIVEIRA_site-miniatura-1024x1024.jpg",
-   "source": "Casa Natura Musical",
-   "notime": true
-  },
-  {
-   "id": "08286ad24c78",
-   "title": "GINA CANTA GAL",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-06T19:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/gina-canta-gal/",
-   "end": "2026-12-06T20:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Gina.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "8af1faf02ffb",
-   "title": "Mauricio Manieri Classics",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2026-12-06T20:00:00-03:00",
-   "price": null,
-   "url": "https://www.ticket360.com.br/evento/33543/ingressos-para-mauricio-manieri-classics-tour-inesquecivel",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/06/EU_MINI_MM.26.webp",
-   "source": "Espaço Unimed"
   },
   {
    "id": "218daebc0cf8",
@@ -159,6 +111,30 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2026-12-13T12:00:00-03:00"
+  },
+  {
+   "id": "0d1cb387e632",
+   "title": "SAULO FERNANDES",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-11T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/saulo-fernandes/",
+   "end": "2026-12-11T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Saulo.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "efcd4240c1c6",
+   "title": "SAULO FERNANDES",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-11T22:30:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/saulo-fernandes/",
+   "end": "2026-12-12T00:00:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Saulo.webp",
+   "source": "Blue Note SP"
   },
   {
    "id": "972eb2f536e5",
