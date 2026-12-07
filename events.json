@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:15:36.330921+00:00",
+ "updated": "2026-12-07T22:29:11.739723+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -27,6 +27,18 @@
    "source": "Blue Note SP"
   },
   {
+   "id": "95e8eafec4da",
+   "title": "Quarteto na Biblioteca Brasiliana",
+   "category": "Música",
+   "venue": "Outros",
+   "start": "2026-12-09T12:00:00-03:00",
+   "price": "Grátis",
+   "url": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
+   "image": null,
+   "source": "Theatro Municipal SP",
+   "notime": true
+  },
+  {
    "id": "9273b42ac0ad",
    "title": "FRANCESCA TANDOI",
    "category": "Show",
@@ -36,18 +48,6 @@
    "url": "https://bluenotesp.com/shows/francesca-tandoi/",
    "end": "2026-12-09T21:30:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Tandoi.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "2be23f15e9c2",
-   "title": "CLEMENTE",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-09T22:30:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/clemente-50-anos-de-rock-e-resistencia/",
-   "end": "2026-12-10T00:00:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Clemente.webp",
    "source": "Blue Note SP"
   },
   {
@@ -85,19 +85,6 @@
    "end": "2026-12-11T00:00:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Vince.webp",
    "source": "Blue Note SP"
-  },
-  {
-   "id": "228aae900b70",
-   "title": "Quarteto na Biblioteca Brasiliana",
-   "category": "Música",
-   "venue": "Outros",
-   "start": "2026-12-11T12:00:00-03:00",
-   "price": "Grátis",
-   "url": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true,
-   "end": "2026-12-09T12:00:00-03:00"
   },
   {
    "id": "fa0669568bfb",
@@ -158,6 +145,30 @@
    "url": "https://www.ticketmaster.com.br/event/sls-supercrown-2026",
    "image": "https://s1.ticketm.net/dam/c/25d/09139288-a226-487d-a98d-6136663e325d_106551_CUSTOM.jpg",
    "source": "Ticketmaster SP"
+  },
+  {
+   "id": "d50ae1d0252e",
+   "title": "ED MOTTA QUARTETO",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-12T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/ed-motta-quarteto-12dez/",
+   "end": "2026-12-12T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/09/12-Site-Blue-Note-SP-400x480px_EdMotta-1.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "670fce6ded99",
+   "title": "ED MOTTA QUARTETO",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-12T22:30:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/ed-motta-quarteto-12dez/",
+   "end": "2026-12-13T00:00:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/09/12-Site-Blue-Note-SP-400x480px_EdMotta-1.webp",
+   "source": "Blue Note SP"
   },
   {
    "id": "ZFIMVHtnMZ17FoA8",
@@ -274,6 +285,18 @@
    "url": "https://www.ticketmaster.com.br/event/jota-quest-sao-paulo",
    "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_CUSTOM.jpg",
    "source": "Ticketmaster SP"
+  },
+  {
+   "id": "930532ddd162",
+   "title": "Corpo Sonoro",
+   "category": "Música",
+   "venue": "Theatro Municipal",
+   "start": "2026-12-20T12:00:00-03:00",
+   "price": null,
+   "url": "https://theatromunicipal.org.br/eventos/corpo-sonoro/",
+   "image": null,
+   "source": "Theatro Municipal SP",
+   "notime": true
   },
   {
    "id": "84c8c56abbc5",
@@ -571,6 +594,18 @@
    "url": "https://www.ticketmaster.com.br/event/venda-geral-foo-fighters-sao-paulo",
    "image": "https://s1.ticketm.net/dam/a/25a/909bcff8-e167-43c9-9dfa-24e77f1af25a_CUSTOM.jpg",
    "source": "Ticketmaster SP"
+  },
+  {
+   "id": "ededc3041646",
+   "title": "BigBand OTHOÁ",
+   "category": "Show",
+   "venue": "Casa Natura Musical",
+   "start": "2027-02-21T12:00:00-03:00",
+   "price": null,
+   "url": "https://bileto.sympla.com.br/event/131066/d/433220",
+   "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/12/BIG-BAND_site-miniatura-1024x1024.jpg",
+   "source": "Casa Natura Musical",
+   "notime": true
   },
   {
    "id": "42a3267297e5",
