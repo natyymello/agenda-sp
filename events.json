@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:09:20.443793+00:00",
+ "updated": "2026-12-09T23:53:22.323503+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -13,30 +13,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2027-01-23T12:00:00-03:00"
-  },
-  {
-   "id": "218daebc0cf8",
-   "title": "TRIBUTO A JOHN COLTRANE &#8211; A LOVE SUPREME",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-08T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/tributo-a-john-coltrane-a-love-supreme-musicman-jazz/",
-   "end": "2026-12-08T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/06/Show_DEZ08_TributoJohnColtrane.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "9273b42ac0ad",
-   "title": "FRANCESCA TANDOI",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-09T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/francesca-tandoi/",
-   "end": "2026-12-09T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Tandoi.webp",
-   "source": "Blue Note SP"
   },
   {
    "id": "6fa048b6199d",
@@ -205,6 +181,18 @@
    "source": "Ticketmaster SP"
   },
   {
+   "id": "f34f616bc6de",
+   "title": "TERRA CELTA",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-13T19:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/terra-celta/",
+   "end": "2026-12-13T20:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Celta.webp",
+   "source": "Blue Note SP"
+  },
+  {
    "id": "2b9394309906",
    "title": "Renato Albani",
    "category": "Show",
@@ -240,6 +228,18 @@
    "end": "2026-12-19T12:00:00-03:00"
   },
   {
+   "id": "15ec46c26a1e",
+   "title": "ERIC CLAPTON TRIBUTE",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-17T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/eric-clapton-tribute-gabi-anias/",
+   "end": "2026-12-17T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Gabi.webp",
+   "source": "Blue Note SP"
+  },
+  {
    "id": "a1859fd5e701",
    "title": "Noite de Festa",
    "category": "Música",
@@ -264,6 +264,19 @@
    "source": "Ticketmaster SP"
   },
   {
+   "id": "cd86f7210824",
+   "title": "Cenas do Theatro – Carta ao Pai",
+   "category": "Teatro",
+   "venue": "Outros",
+   "start": "2026-12-19T12:00:00-03:00",
+   "price": null,
+   "url": "https://theatromunicipal.org.br/eventos/cenas-do-theatro-carta-ao-pai/",
+   "image": null,
+   "source": "Theatro Municipal SP",
+   "notime": true,
+   "end": "2026-12-20T12:00:00-03:00"
+  },
+  {
    "id": "2452c69eb7df",
    "title": "Balé da Cidade no CCSP – Laboratório de Criação",
    "category": "Dança",
@@ -285,18 +298,6 @@
    "url": "https://www.ticketmaster.com.br/event/jota-quest-sao-paulo",
    "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_CUSTOM.jpg",
    "source": "Ticketmaster SP"
-  },
-  {
-   "id": "930532ddd162",
-   "title": "Corpo Sonoro",
-   "category": "Música",
-   "venue": "Theatro Municipal",
-   "start": "2026-12-20T12:00:00-03:00",
-   "price": null,
-   "url": "https://theatromunicipal.org.br/eventos/corpo-sonoro/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true
   },
   {
    "id": "84c8c56abbc5",
