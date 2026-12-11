@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:53:22.323503+00:00",
+ "updated": "2026-12-11T02:20:08.866468+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -13,42 +13,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2027-01-23T12:00:00-03:00"
-  },
-  {
-   "id": "6fa048b6199d",
-   "title": "Movimento Imprevisto: Dança e cordas",
-   "category": "Música",
-   "venue": "Praça das Artes",
-   "start": "2026-12-10T12:00:00-03:00",
-   "price": "Grátis",
-   "url": "https://theatromunicipal.org.br/eventos/movimento-imprevisto-dialogo-entre-danca-e-cordas/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true
-  },
-  {
-   "id": "77b62e5a90e3",
-   "title": "TRIBUTO VINCE GUARALDI &#8211; A CHARLIE BROWN CHRISTMAS",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-10T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/tributo-vince-guaraldi-a-charlie-brown-christmas/",
-   "end": "2026-12-10T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Vince.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "5e02618d6806",
-   "title": "TRIBUTO VINCE GUARALDI &#8211; A CHARLIE BROWN CHRISTMAS",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-10T22:30:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/tributo-vince-guaraldi-a-charlie-brown-christmas/",
-   "end": "2026-12-11T00:00:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Vince.webp",
-   "source": "Blue Note SP"
   },
   {
    "id": "228aae900b70",
@@ -237,6 +201,18 @@
    "url": "https://bluenotesp.com/shows/eric-clapton-tribute-gabi-anias/",
    "end": "2026-12-17T21:30:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Gabi.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "4983bf124252",
+   "title": "A ESPETACULAR CHARANGA DO FRANÇA",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-17T22:30:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/a-espetacular-charanga-do-franca/",
+   "end": "2026-12-18T00:00:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Paulinho.webp",
    "source": "Blue Note SP"
   },
   {
@@ -687,6 +663,18 @@
    "price": null,
    "url": "https://bileto.sympla.com.br/event/130849/d/431665",
    "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/12/JAMBU-BAD-LUV_site-miniatura-1024x1024.jpg",
+   "source": "Casa Natura Musical",
+   "notime": true
+  },
+  {
+   "id": "2d24f3ad4937",
+   "title": "LBR apresenta: Los Sebosos Postizos & Trio Mocotó celebram Jorge Ben Jor",
+   "category": "Show",
+   "venue": "Casa Natura Musical",
+   "start": "2027-03-05T12:00:00-03:00",
+   "price": null,
+   "url": "https://bileto.sympla.com.br/event/131482/d/435380",
+   "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/12/Site-Miniatura-Homepage-1080x1080-sem-texto-1024x1024.png",
    "source": "Casa Natura Musical",
    "notime": true
   },
