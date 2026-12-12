@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:20:08.866468+00:00",
+ "updated": "2026-12-12T02:09:23.515269+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -15,18 +15,6 @@
    "end": "2027-01-23T12:00:00-03:00"
   },
   {
-   "id": "228aae900b70",
-   "title": "Quarteto na Biblioteca Brasiliana",
-   "category": "Música",
-   "venue": "Outros",
-   "start": "2026-12-11T12:00:00-03:00",
-   "price": "Grátis",
-   "url": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true
-  },
-  {
    "id": "fa0669568bfb",
    "title": "Tarsila, a brasileira",
    "category": "Música",
@@ -38,30 +26,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2026-12-13T12:00:00-03:00"
-  },
-  {
-   "id": "0d1cb387e632",
-   "title": "SAULO FERNANDES",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-11T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/saulo-fernandes/",
-   "end": "2026-12-11T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Saulo.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "efcd4240c1c6",
-   "title": "SAULO FERNANDES",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-11T22:30:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/saulo-fernandes/",
-   "end": "2026-12-12T00:00:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Saulo.webp",
-   "source": "Blue Note SP"
   },
   {
    "id": "972eb2f536e5",
@@ -229,6 +193,18 @@
    "end": "2026-12-19T12:00:00-03:00"
   },
   {
+   "id": "ff6635d02921",
+   "title": "FERNANDO DELUQUI",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-18T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/fernando-deluqui/",
+   "end": "2026-12-18T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Deluqui.webp",
+   "source": "Blue Note SP"
+  },
+  {
    "id": "ZFIMVHtnMZ17afeZ",
    "title": "Ozzmosis | The Cavern Club",
    "category": "Show",
@@ -274,6 +250,18 @@
    "url": "https://www.ticketmaster.com.br/event/jota-quest-sao-paulo",
    "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_CUSTOM.jpg",
    "source": "Ticketmaster SP"
+  },
+  {
+   "id": "930532ddd162",
+   "title": "Corpo Sonoro",
+   "category": "Música",
+   "venue": "Theatro Municipal",
+   "start": "2026-12-20T12:00:00-03:00",
+   "price": null,
+   "url": "https://theatromunicipal.org.br/eventos/corpo-sonoro/",
+   "image": null,
+   "source": "Theatro Municipal SP",
+   "notime": true
   },
   {
    "id": "84c8c56abbc5",
