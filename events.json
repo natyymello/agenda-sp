@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:09:23.515269+00:00",
+ "updated": "2026-12-13T00:53:16.544023+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -26,53 +26,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2026-12-13T12:00:00-03:00"
-  },
-  {
-   "id": "972eb2f536e5",
-   "title": "FBC",
-   "category": "Show",
-   "venue": "Casa Natura Musical",
-   "start": "2026-12-12T12:00:00-03:00",
-   "price": null,
-   "url": "https://bileto.sympla.com.br/event/129305/d/424753",
-   "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/10/FBC_site-miniatura-1024x1024.jpg",
-   "source": "Casa Natura Musical",
-   "notime": true
-  },
-  {
-   "id": "ZFIMVHtnMZ17Ft7z",
-   "title": "SLS Super Crown 2026 Apresentado pela BB Seguros | São Paulo",
-   "category": "Outros",
-   "venue": "Ginásio do Ibirapuera",
-   "start": "2026-12-12T12:00:00Z",
-   "price": null,
-   "url": "https://www.ticketmaster.com.br/event/sls-supercrown-2026",
-   "image": "https://s1.ticketm.net/dam/c/25d/09139288-a226-487d-a98d-6136663e325d_106551_CUSTOM.jpg",
-   "source": "Ticketmaster SP"
-  },
-  {
-   "id": "d50ae1d0252e",
-   "title": "ED MOTTA QUARTETO",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-12T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/ed-motta-quarteto-12dez/",
-   "end": "2026-12-12T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/09/12-Site-Blue-Note-SP-400x480px_EdMotta-1.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "670fce6ded99",
-   "title": "ED MOTTA QUARTETO",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-12T22:30:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/ed-motta-quarteto-12dez/",
-   "end": "2026-12-13T00:00:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/09/12-Site-Blue-Note-SP-400x480px_EdMotta-1.webp",
-   "source": "Blue Note SP"
   },
   {
    "id": "ZFIMVHtnMZ17FoA8",
@@ -191,6 +144,18 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2026-12-19T12:00:00-03:00"
+  },
+  {
+   "id": "e8ded1991fde",
+   "title": "MANIFESTO TROPICAL COM PEDRO BABY E LUCIO MAURO FILHO",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-18T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/manifesto-tropical-com-pedro-baby-e-lucio-mauro-filho/",
+   "end": "2026-12-18T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Manifesto.webp",
+   "source": "Blue Note SP"
   },
   {
    "id": "ff6635d02921",
