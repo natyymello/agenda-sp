@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:53:16.544023+00:00",
+ "updated": "2026-12-14T00:32:00.215449+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -13,76 +13,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2027-01-23T12:00:00-03:00"
-  },
-  {
-   "id": "fa0669568bfb",
-   "title": "Tarsila, a brasileira",
-   "category": "Música",
-   "venue": "Theatro Municipal",
-   "start": "2026-12-11T12:00:00-03:00",
-   "price": null,
-   "url": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true,
-   "end": "2026-12-13T12:00:00-03:00"
-  },
-  {
-   "id": "ZFIMVHtnMZ17FoA8",
-   "title": "Djavan: 50 Anos Só Sucessos - São Paulo",
-   "category": "Música",
-   "venue": "Mercado Livre Arena Pacaembu",
-   "start": "2026-12-12T23:00:00Z",
-   "price": null,
-   "url": "https://www.ticketmaster.com.br/event/venda-geral-djavan-50-anos-so-sucessos-sao-paulo",
-   "image": "https://s1.ticketm.net/dam/a/52a/ee9889b6-3eaf-4457-93cd-f311c0d6b52a_1802351_CUSTOM.jpg",
-   "source": "Ticketmaster SP"
-  },
-  {
-   "id": "df1cf0cbe5de",
-   "title": "Vanessa Moreno Visita Djavan",
-   "category": "Música",
-   "venue": "Casa Natura Musical",
-   "start": "2026-12-13T12:00:00-03:00",
-   "price": null,
-   "url": "https://bileto.sympla.com.br/event/128542/d/421260",
-   "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/10/VANESSA-MORENO_site-miniatura-1024x1024.jpg",
-   "source": "Casa Natura Musical",
-   "notime": true
-  },
-  {
-   "id": "ZFIMVHtnMZ17ak7N",
-   "title": "SLS Super Crown 2026 Apresentado pela BB Seguros | São Paulo",
-   "category": "Outros",
-   "venue": "Ginásio do Ibirapuera",
-   "start": "2026-12-13T12:00:00Z",
-   "price": null,
-   "url": "https://www.ticketmaster.com.br/event/sls-supercrown-2026",
-   "image": "https://s1.ticketm.net/dam/c/25d/09139288-a226-487d-a98d-6136663e325d_106551_CUSTOM.jpg",
-   "source": "Ticketmaster SP"
-  },
-  {
-   "id": "f34f616bc6de",
-   "title": "TERRA CELTA",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-13T19:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/terra-celta/",
-   "end": "2026-12-13T20:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Celta.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "2b9394309906",
-   "title": "Renato Albani",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2026-12-13T19:30:00-03:00",
-   "price": null,
-   "url": "https://ingressodigital.com/evento/21638/renato-albani-salve-se-quem-puder",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/09/SITEEU_Miniatura_Albani_13.12.2026.webp",
-   "source": "Espaço Unimed"
   },
   {
    "id": "ZFIMVHtnMZ17F3pb",
@@ -167,6 +97,18 @@
    "url": "https://bluenotesp.com/shows/fernando-deluqui/",
    "end": "2026-12-18T21:30:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Deluqui.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "c75cd02fbc0f",
+   "title": "LUNA DI CANTA ÉDITH PIAF",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-18T22:30:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/luna-di-canta-edith-piaf/",
+   "end": "2026-12-19T00:00:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_LunaDI.webp",
    "source": "Blue Note SP"
   },
   {
@@ -960,6 +902,17 @@
    "price": null,
    "url": "https://www.espacounimed.com.br/show/leonardo-3/",
    "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/11/EU_MINI_Leonardo_27.webp",
+   "source": "Espaço Unimed"
+  },
+  {
+   "id": "b1ee364ada6b",
+   "title": "Renato Albani",
+   "category": "Show",
+   "venue": "Espaço Unimed",
+   "start": "2027-04-18T18:30:00-03:00",
+   "price": null,
+   "url": "https://ingressodigital.com/evento/22721/renato-albani-salve-se-quem-puder",
+   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/09/SITEEU_Miniatura_Albani_13.12.2026.webp",
    "source": "Espaço Unimed"
   },
   {
