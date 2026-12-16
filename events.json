@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-15T06:08:34.977881+00:00",
+ "updated": "2026-12-16T04:07:18.786609+00:00",
  "events": [
-  {
-   "id": "10f601a135eb",
-   "title": "Exposição “Memórias em Cena: Pérolas de Naum no Municipal”",
-   "category": "Teatro",
-   "venue": "Theatro Municipal",
-   "start": "2026-10-24T12:00:00-03:00",
-   "price": "Grátis",
-   "url": "https://theatromunicipal.org.br/eventos/exposicao-memorias-em-cena-perolas-de-naum-no-municipal/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true,
-   "end": "2027-01-23T12:00:00-03:00"
-  },
-  {
-   "id": "7fb168dffb87",
-   "title": "Balé da Cidade no CCSP – Adeus, deus",
-   "category": "Dança",
-   "venue": "Outros",
-   "start": "2026-12-17T12:00:00-03:00",
-   "price": "Grátis",
-   "url": "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-adeus-deus/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true,
-   "end": "2026-12-19T12:00:00-03:00"
-  },
   {
    "id": "15ec46c26a1e",
    "title": "ERIC CLAPTON TRIBUTE",
@@ -38,19 +12,6 @@
    "end": "2026-12-17T21:30:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Gabi.webp",
    "source": "Blue Note SP"
-  },
-  {
-   "id": "a1859fd5e701",
-   "title": "Noite de Festa",
-   "category": "Música",
-   "venue": "Theatro Municipal",
-   "start": "2026-12-18T12:00:00-03:00",
-   "price": null,
-   "url": "https://theatromunicipal.org.br/eventos/concerto-noite-de-festa/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true,
-   "end": "2026-12-19T12:00:00-03:00"
   },
   {
    "id": "e8ded1991fde",
@@ -100,30 +61,6 @@
    "source": "Ticketmaster SP"
   },
   {
-   "id": "cd86f7210824",
-   "title": "Cenas do Theatro – Carta ao Pai",
-   "category": "Teatro",
-   "venue": "Outros",
-   "start": "2026-12-19T12:00:00-03:00",
-   "price": null,
-   "url": "https://theatromunicipal.org.br/eventos/cenas-do-theatro-carta-ao-pai/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true
-  },
-  {
-   "id": "2452c69eb7df",
-   "title": "Balé da Cidade no CCSP – Laboratório de Criação",
-   "category": "Dança",
-   "venue": "Outros",
-   "start": "2026-12-19T12:00:00-03:00",
-   "price": "Grátis",
-   "url": "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-lab-c/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true
-  },
-  {
    "id": "86433bc37c3c",
    "title": "TONANNI CANTA MICHAEL BUBLÉ",
    "category": "Show",
@@ -145,18 +82,6 @@
    "url": "https://www.ticketmaster.com.br/event/jota-quest-sao-paulo",
    "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_CUSTOM.jpg",
    "source": "Ticketmaster SP"
-  },
-  {
-   "id": "930532ddd162",
-   "title": "Corpo Sonoro",
-   "category": "Música",
-   "venue": "Theatro Municipal",
-   "start": "2026-12-20T12:00:00-03:00",
-   "price": null,
-   "url": "https://theatromunicipal.org.br/eventos/corpo-sonoro/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true
   },
   {
    "id": "84c8c56abbc5",
@@ -858,6 +783,17 @@
    "url": "https://www.ticketmaster.com.br/event/vg-hilary-duff-data-extra",
    "image": "https://s1.ticketm.net/dam/a/79d/8bcf830c-6388-4fad-b488-75ade6e3179d_CUSTOM.jpg",
    "source": "Ticketmaster SP"
+  },
+  {
+   "id": "2c96e90567ef",
+   "title": "Nazareth + White Lion",
+   "category": "Show",
+   "venue": "Tokio Marine Hall",
+   "start": "2027-08-27T21:00:00-03:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/nazareth-white-lion--tokio-marine-hall?utm_source=SITE_TMH&utm_campaign=Nazareth",
+   "image": "https://www.tokiomarinehall.com.br/wp-content/uploads/2026/12/destaque_st_wlN-1.jpg",
+   "source": "Tokio Marine Hall"
   },
   {
    "id": "ZFIMVHtnMZauQt",
