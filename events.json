@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:12:15.225506+00:00",
+ "updated": "2026-12-18T15:36:15.932183+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -455,6 +455,17 @@
    "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/11/BAILE-DO-MAGAL_site-miniatura-1024x1024.jpg",
    "source": "Casa Natura Musical",
    "notime": true
+  },
+  {
+   "id": "017a4b4f2078",
+   "title": "Lance De Escola",
+   "category": "Show",
+   "venue": "Tokio Marine Hall",
+   "start": "2027-02-06T17:00:00-03:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/lance-de-escola-tokio-marine-hall?utm_source=SITE_TMH&utm_campaign=Lance",
+   "image": "https://www.tokiomarinehall.com.br/wp-content/uploads/2026/12/destaque_st_LDE.jpg",
+   "source": "Tokio Marine Hall"
   },
   {
    "id": "ZFIMVHtnMZ17FACe",
