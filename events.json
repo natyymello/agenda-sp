@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:37:42.944111+00:00",
+ "updated": "2026-12-18T00:12:15.225506+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -26,18 +26,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2026-12-19T12:00:00-03:00"
-  },
-  {
-   "id": "15ec46c26a1e",
-   "title": "ERIC CLAPTON TRIBUTE",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-17T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/eric-clapton-tribute-gabi-anias/",
-   "end": "2026-12-17T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Gabi.webp",
-   "source": "Blue Note SP"
   },
   {
    "id": "a1859fd5e701",
@@ -124,6 +112,18 @@
    "notime": true
   },
   {
+   "id": "7d43100755aa",
+   "title": "PAULINHO MOSKA",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-19T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/paulinho-moska/",
+   "end": "2026-12-19T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Moska.webp",
+   "source": "Blue Note SP"
+  },
+  {
    "id": "86433bc37c3c",
    "title": "TONANNI CANTA MICHAEL BUBLÉ",
    "category": "Show",
@@ -133,6 +133,18 @@
    "url": "https://bluenotesp.com/shows/tonanni-canta-michael-buble/",
    "end": "2026-12-19T21:30:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Tonanni-1.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "fa2620271e33",
+   "title": "PAULINHO MOSKA",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-19T22:30:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/paulinho-moska/",
+   "end": "2026-12-20T00:00:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Moska.webp",
    "source": "Blue Note SP"
   },
   {
@@ -215,6 +227,17 @@
    "notime": true
   },
   {
+   "id": "ZFIMVHtnMZ17a3k4",
+   "title": "Ms. Lauryn Hill & Wyclef Jean Celebrate 30 years of Fugees: The Score",
+   "category": "Show",
+   "venue": "Allianz Parque",
+   "start": "2027-01-17T00:00:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/ms-lauryn-hill-and-wyclef-jean-celebrate-30-years-of-the-fugees",
+   "image": "https://s1.ticketm.net/dam/a/cf5/b2a61259-5ef3-4c3c-be87-2138eaf62cf5_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
    "id": "f210cba556d0",
    "title": "Ilú Obá de Min part. MC Tha",
    "category": "Show",
@@ -236,6 +259,18 @@
    "url": "https://www.espacounimed.com.br/show/bloco-do-silva/",
    "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/11/EU_MINI_BlocodoSilva_27.webp",
    "source": "Espaço Unimed"
+  },
+  {
+   "id": "1e718bc4ba9a",
+   "title": "Forró sapatão",
+   "category": "Forró",
+   "venue": "Casa Natura Musical",
+   "start": "2027-01-21T12:00:00-03:00",
+   "price": null,
+   "url": "https://bileto.sympla.com.br/event/131511",
+   "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/12/FORRO-SAPATAO_site-miniatura-1024x1024.jpg",
+   "source": "Casa Natura Musical",
+   "notime": true
   },
   {
    "id": "c3058d3744a2",
@@ -772,6 +807,17 @@
    "source": "Espaço Unimed"
   },
   {
+   "id": "958bfde65e44",
+   "title": "Raça Negra",
+   "category": "Show",
+   "venue": "Espaço Unimed",
+   "start": "2027-04-03T22:00:00-03:00",
+   "price": null,
+   "url": "https://www.espacounimed.com.br/show/raca-negra-4/",
+   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/SITEEU_Miniatura_RN27.webp",
+   "source": "Espaço Unimed"
+  },
+  {
    "id": "ZFIMVHtnMZ17F3_b",
    "title": "Louis Tomlinson: How Did We Get Here? Latin American Tour",
    "category": "Show",
@@ -861,6 +907,17 @@
    "source": "Espaço Unimed"
   },
   {
+   "id": "ZFIMVHtnMZ17aSf8",
+   "title": "Rick Wakeman | Tokio Marine Hall",
+   "category": "Show",
+   "venue": "Tokio Marine Hall",
+   "start": "2027-04-15T00:00:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/rick-wakeman-tokio-marine-hall",
+   "image": "https://s1.ticketm.net/dam/a/9f9/3b076758-a52d-4bfe-ab3c-001ac8d919f9_1460141_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
    "id": "c5aafcd102d7",
    "title": "RICK WAKEMAN - The  keyboard wizard from yes",
    "category": "Show",
@@ -870,6 +927,17 @@
    "url": "https://www.ticketmaster.com.br/event/rick-wakeman-tokio-marine-hall?utm_source=SITE_TMH&utm_campaign=RickWakeman",
    "image": "https://www.tokiomarinehall.com.br/wp-content/uploads/2026/11/destaque_st_RWK.jpg",
    "source": "Tokio Marine Hall"
+  },
+  {
+   "id": "ZFIMVHtnMZ17aS4g",
+   "title": "Rick Wakeman | Tokio Marine Hall",
+   "category": "Show",
+   "venue": "Tokio Marine Hall",
+   "start": "2027-04-16T00:00:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/rick-wakeman-tokio-marine-hall",
+   "image": "https://s1.ticketm.net/dam/a/9f9/3b076758-a52d-4bfe-ab3c-001ac8d919f9_1460141_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
   },
   {
    "id": "aa0e4b56c0f7",
@@ -944,7 +1012,7 @@
    "venue": "Espaço Unimed",
    "start": "2027-04-22T21:00:00-03:00",
    "price": null,
-   "url": "https://www.ticket360.com.br/evento/34780/ingressos-para-revisiting-creedence",
+   "url": "https://www.espacounimed.com.br/show/revisiting-creedence/",
    "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/SITEEU_Miniatura_Creedence.webp",
    "source": "Espaço Unimed"
   },
@@ -971,6 +1039,17 @@
    "source": "Tokio Marine Hall"
   },
   {
+   "id": "ZFIMVHtnMZ17aMOS",
+   "title": "Daniel Boaventura | Tokio Marine Hall",
+   "category": "Show",
+   "venue": "Tokio Marine Hall",
+   "start": "2027-05-09T00:00:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/daniel-boaventura-tokio-marine-hall",
+   "image": "https://s1.ticketm.net/dam/c/efe/3c52b28b-0180-4ddc-b4f3-72e93ea06efe_105451_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
    "id": "ZFIMVHtnMZ17aFJk",
    "title": "Criolo: Nó na Orelha 15 Anos | São Paulo",
    "category": "Show",
@@ -991,6 +1070,17 @@
    "url": "https://www.ticketmaster.com.br/event/starship-featuring-mickey-thomas-sao-paulo",
    "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/EU_MINI_Starship_27.webp",
    "source": "Espaço Unimed"
+  },
+  {
+   "id": "b05d8c17572d",
+   "title": "Iza",
+   "category": "Show",
+   "venue": "Tokio Marine Hall",
+   "start": "2027-05-15T21:30:00-03:00",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/iza-tokio-marine-hall?utm_source=SITE_TMH&utm_campaign=Iza",
+   "image": "https://www.tokiomarinehall.com.br/wp-content/uploads/2026/12/destaque_st_Iza.jpg",
+   "source": "Tokio Marine Hall"
   },
   {
    "id": "e76ac40a1535",
@@ -1125,6 +1215,28 @@
    "source": "Ticketmaster SP"
   },
   {
+   "id": "ZFIMVHtnMZ17aUP_",
+   "title": "Sandy e Junior | São Paulo | Nubank Parque",
+   "category": "Show",
+   "venue": "Allianz Parque",
+   "start": "2027-07-29T22:30:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+   "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
+   "id": "ZFIMVHtnMZ17aUPx",
+   "title": "Sandy e Junior | São Paulo | Nubank Parque",
+   "category": "Show",
+   "venue": "Allianz Parque",
+   "start": "2027-07-31T22:30:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/vg-sandy-junior",
+   "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
    "id": "ZFIMVHtnMZ177s_E",
    "title": "The Town Club 2027",
    "category": "Show",
@@ -1189,6 +1301,50 @@
    "url": "https://www.ticketmaster.com.br/event/nazareth-white-lion--tokio-marine-hall?utm_source=SITE_TMH&utm_campaign=Nazareth",
    "image": "https://www.tokiomarinehall.com.br/wp-content/uploads/2026/12/destaque_st_wlN-1.jpg",
    "source": "Tokio Marine Hall"
+  },
+  {
+   "id": "ZFIMVHtnMZ17azP4",
+   "title": "Sandy e Junior | São Paulo | Morumbis",
+   "category": "Show",
+   "venue": "MorumBis",
+   "start": "2027-09-24T22:30:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/vg-sandy-e-junior-morumbis",
+   "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
+   "id": "ZFIMVHtnMZ17azPI",
+   "title": "Sandy e Junior | São Paulo | Morumbis",
+   "category": "Show",
+   "venue": "MorumBis",
+   "start": "2027-09-26T22:30:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/vg-sandy-e-junior-morumbis",
+   "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
+   "id": "ZFIMVHtnMZ17azPt",
+   "title": "Sandy e Junior | São Paulo | Morumbis",
+   "category": "Show",
+   "venue": "MorumBis",
+   "start": "2027-09-30T22:30:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/vg-sandy-e-junior-morumbis",
+   "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
+  },
+  {
+   "id": "ZFIMVHtnMZ17azPY",
+   "title": "Sandy e Junior | São Paulo | Morumbis",
+   "category": "Show",
+   "venue": "MorumBis",
+   "start": "2027-10-02T22:30:00Z",
+   "price": null,
+   "url": "https://www.ticketmaster.com.br/event/vg-sandy-e-junior-morumbis",
+   "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
+   "source": "Ticketmaster SP"
   },
   {
    "id": "ef9dea4a4cc3",
