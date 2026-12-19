@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:36:15.932183+00:00",
+ "updated": "2026-12-19T00:06:31.124969+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -39,30 +39,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2026-12-19T12:00:00-03:00"
-  },
-  {
-   "id": "e8ded1991fde",
-   "title": "MANIFESTO TROPICAL COM PEDRO BABY E LUCIO MAURO FILHO",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-18T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/manifesto-tropical-com-pedro-baby-e-lucio-mauro-filho/",
-   "end": "2026-12-18T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Manifesto.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "ff6635d02921",
-   "title": "FERNANDO DELUQUI",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-18T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/fernando-deluqui/",
-   "end": "2026-12-18T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Deluqui.webp",
-   "source": "Blue Note SP"
   },
   {
    "id": "c75cd02fbc0f",
@@ -112,18 +88,6 @@
    "notime": true
   },
   {
-   "id": "7d43100755aa",
-   "title": "PAULINHO MOSKA",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-19T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/paulinho-moska/",
-   "end": "2026-12-19T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Moska.webp",
-   "source": "Blue Note SP"
-  },
-  {
    "id": "86433bc37c3c",
    "title": "TONANNI CANTA MICHAEL BUBLÉ",
    "category": "Show",
@@ -136,6 +100,18 @@
    "source": "Blue Note SP"
   },
   {
+   "id": "7d43100755aa",
+   "title": "PAULINHO MOSKA",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-19T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/paulinho-moska/",
+   "end": "2026-12-19T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Moska.webp",
+   "source": "Blue Note SP"
+  },
+  {
    "id": "fa2620271e33",
    "title": "PAULINHO MOSKA",
    "category": "Show",
@@ -145,6 +121,18 @@
    "url": "https://bluenotesp.com/shows/paulinho-moska/",
    "end": "2026-12-20T00:00:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Moska.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "0af721706e5c",
+   "title": "TRIBUTO STING &#038; THE POLICE",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-19T22:30:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/tributo-sting-the-police/",
+   "end": "2026-12-20T00:00:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_StingPolic.webp",
    "source": "Blue Note SP"
   },
   {
@@ -180,6 +168,18 @@
    "url": "https://www.ticketmaster.com.br/event/gato-galactico-especial-de-natal-tokio-marine-hall?utm_source=SITE_TMH&utm_campaign=GatoGal",
    "image": "https://www.tokiomarinehall.com.br/wp-content/uploads/2026/08/destaque_st_gatoDez.jpg",
    "source": "Tokio Marine Hall"
+  },
+  {
+   "id": "bd0db4793b99",
+   "title": "MILES DAVIS &#8211; 100 ANOS",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-20T19:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/miles-davis-100-anos/",
+   "end": "2026-12-20T20:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_BepopBossa-1.webp",
+   "source": "Blue Note SP"
   },
   {
    "id": "d4c4d20f4356",
