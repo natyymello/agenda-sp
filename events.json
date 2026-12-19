@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:52:09.104941+00:00",
+ "updated": "2026-12-19T23:43:28.664757+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -13,92 +13,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2027-01-23T12:00:00-03:00"
-  },
-  {
-   "id": "7fb168dffb87",
-   "title": "Balé da Cidade no CCSP – Adeus, deus",
-   "category": "Dança",
-   "venue": "Outros",
-   "start": "2026-12-17T12:00:00-03:00",
-   "price": "Grátis",
-   "url": "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-adeus-deus/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true,
-   "end": "2026-12-19T12:00:00-03:00"
-  },
-  {
-   "id": "a1859fd5e701",
-   "title": "Noite de Festa",
-   "category": "Música",
-   "venue": "Theatro Municipal",
-   "start": "2026-12-18T12:00:00-03:00",
-   "price": null,
-   "url": "https://theatromunicipal.org.br/eventos/concerto-noite-de-festa/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true,
-   "end": "2026-12-19T12:00:00-03:00"
-  },
-  {
-   "id": "cd86f7210824",
-   "title": "Cenas do Theatro – Carta ao Pai",
-   "category": "Teatro",
-   "venue": "Outros",
-   "start": "2026-12-19T12:00:00-03:00",
-   "price": null,
-   "url": "https://theatromunicipal.org.br/eventos/cenas-do-theatro-carta-ao-pai/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true
-  },
-  {
-   "id": "2452c69eb7df",
-   "title": "Balé da Cidade no CCSP – Laboratório de Criação",
-   "category": "Dança",
-   "venue": "Outros",
-   "start": "2026-12-19T12:00:00-03:00",
-   "price": "Grátis",
-   "url": "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-lab-c/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true
-  },
-  {
-   "id": "86433bc37c3c",
-   "title": "TONANNI CANTA MICHAEL BUBLÉ",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-19T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/tonanni-canta-michael-buble/",
-   "end": "2026-12-19T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Tonanni-1.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "7d43100755aa",
-   "title": "PAULINHO MOSKA",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-19T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/paulinho-moska/",
-   "end": "2026-12-19T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Moska.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "fa2620271e33",
-   "title": "PAULINHO MOSKA",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-19T22:30:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/paulinho-moska/",
-   "end": "2026-12-20T00:00:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Moska.webp",
-   "source": "Blue Note SP"
   },
   {
    "id": "0af721706e5c",
@@ -213,6 +127,42 @@
    "url": "https://bluenotesp.com/shows/the-christmas-jazz-big-band/",
    "end": "2026-12-24T00:00:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Christmas.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "7b50f0ac8b71",
+   "title": "RÉVEILLON 2027",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-31T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/reveillon-2027/",
+   "end": "2026-12-31T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/09/12-Site-Blue-Note-SP-400x480px_Reveillon01.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "d7577e427041",
+   "title": "DOMINIC MILLER",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2027-01-05T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/dominic-miller/",
+   "end": "2027-01-05T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Miller.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "fbfd9e3b7a06",
+   "title": "DOMINIC MILLER",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2027-01-05T22:30:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/dominic-miller/",
+   "end": "2027-01-06T00:00:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Miller.webp",
    "source": "Blue Note SP"
   },
   {
