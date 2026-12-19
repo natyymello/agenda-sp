@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:06:31.124969+00:00",
+ "updated": "2026-12-19T14:52:09.104941+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -39,29 +39,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2026-12-19T12:00:00-03:00"
-  },
-  {
-   "id": "c75cd02fbc0f",
-   "title": "LUNA DI CANTA ÉDITH PIAF",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-18T22:30:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/luna-di-canta-edith-piaf/",
-   "end": "2026-12-19T00:00:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_LunaDI.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "ZFIMVHtnMZ17afeZ",
-   "title": "Ozzmosis | The Cavern Club",
-   "category": "Show",
-   "venue": "The Cavern Club",
-   "start": "2026-12-19T00:30:00Z",
-   "price": null,
-   "url": "https://www.ticketmaster.com.br/event/ozzmosis-the-cavern-club",
-   "image": "https://s1.ticketm.net/dam/a/fe2/4dea843f-9d27-42d1-a4c7-4124cc69cfe2_CUSTOM.jpg",
-   "source": "Ticketmaster SP"
   },
   {
    "id": "cd86f7210824",
@@ -204,6 +181,18 @@
    "source": "Ticketmaster SP"
   },
   {
+   "id": "573103fa19d7",
+   "title": "THE CHRISTMAS JAZZ BIG BAND",
+   "category": "Música",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-23T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/the-christmas-jazz-big-band/",
+   "end": "2026-12-23T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Christmas.webp",
+   "source": "Blue Note SP"
+  },
+  {
    "id": "1ce73e58561c",
    "title": "Livinho",
    "category": "Show",
@@ -213,6 +202,18 @@
    "url": "https://www.espacounimed.com.br/show/livinho/",
    "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/08/Miniatura_livinho_2026.webp",
    "source": "Espaço Unimed"
+  },
+  {
+   "id": "6a33ca8a5a12",
+   "title": "THE CHRISTMAS JAZZ BIG BAND",
+   "category": "Música",
+   "venue": "Blue Note São Paulo",
+   "start": "2026-12-23T22:30:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/the-christmas-jazz-big-band/",
+   "end": "2026-12-24T00:00:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Christmas.webp",
+   "source": "Blue Note SP"
   },
   {
    "id": "42df4ec5e03d",
