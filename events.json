@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:43:28.664757+00:00",
+ "updated": "2026-12-20T15:02:55.449893+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -13,29 +13,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2027-01-23T12:00:00-03:00"
-  },
-  {
-   "id": "0af721706e5c",
-   "title": "TRIBUTO STING &#038; THE POLICE",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-19T22:30:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/tributo-sting-the-police/",
-   "end": "2026-12-20T00:00:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_StingPolic.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "ZFIMVHtnMZ17aKuf",
-   "title": "Jota Quest: Segue o Baile | São Paulo",
-   "category": "Show",
-   "venue": "Suhai Music Hall",
-   "start": "2026-12-20T00:00:00Z",
-   "price": null,
-   "url": "https://www.ticketmaster.com.br/event/jota-quest-sao-paulo",
-   "image": "https://s1.ticketm.net/dam/c/548/5fefbd1c-973b-4b0e-9b2e-d78e4ce37548_106111_CUSTOM.jpg",
-   "source": "Ticketmaster SP"
   },
   {
    "id": "930532ddd162",
@@ -163,6 +140,18 @@
    "url": "https://bluenotesp.com/shows/dominic-miller/",
    "end": "2027-01-06T00:00:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_Miller.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "0f439f891844",
+   "title": "DIVAS DO JAZZ POR INDIANA NOMMA",
+   "category": "Música",
+   "venue": "Blue Note São Paulo",
+   "start": "2027-01-06T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/divas-do-jazz-por-indiana-nomma/",
+   "end": "2027-01-06T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Divas-1.webp",
    "source": "Blue Note SP"
   },
   {
