@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-21T00:11:59.358539+00:00",
+ "updated": "2026-12-21T18:38:24.815493+00:00",
  "events": [
-  {
-   "id": "10f601a135eb",
-   "title": "Exposição “Memórias em Cena: Pérolas de Naum no Municipal”",
-   "category": "Teatro",
-   "venue": "Theatro Municipal",
-   "start": "2026-10-24T12:00:00-03:00",
-   "price": "Grátis",
-   "url": "https://theatromunicipal.org.br/eventos/exposicao-memorias-em-cena-perolas-de-naum-no-municipal/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true,
-   "end": "2027-01-23T12:00:00-03:00"
-  },
   {
    "id": "573103fa19d7",
    "title": "THE CHRISTMAS JAZZ BIG BAND",
@@ -25,17 +12,6 @@
    "end": "2026-12-23T21:30:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Christmas.webp",
    "source": "Blue Note SP"
-  },
-  {
-   "id": "1ce73e58561c",
-   "title": "Livinho",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2026-12-23T21:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/livinho/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/08/Miniatura_livinho_2026.webp",
-   "source": "Espaço Unimed"
   },
   {
    "id": "6a33ca8a5a12",
@@ -145,17 +121,6 @@
    "notime": true
   },
   {
-   "id": "3fc773e182a2",
-   "title": "Bloco do Silva",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-01-17T19:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/bloco-do-silva/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/11/EU_MINI_BlocodoSilva_27.webp",
-   "source": "Espaço Unimed"
-  },
-  {
    "id": "1e718bc4ba9a",
    "title": "Forró sapatão",
    "category": "Forró",
@@ -178,17 +143,6 @@
    "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/12/EXPLODE-CORACAO_site-miniatura-1024x1024.jpg",
    "source": "Casa Natura Musical",
    "notime": true
-  },
-  {
-   "id": "b2381364c0e5",
-   "title": "Baco Exu do Blues",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-01-22T23:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/baco-exu-do-blues-4/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/10/EU_MINI_Baco_27.webp",
-   "source": "Espaço Unimed"
   },
   {
    "id": "a3bee142b8a3",
@@ -224,17 +178,6 @@
    "url": "https://www.ticketmaster.com.br/event/saint-levant",
    "image": "https://s1.ticketm.net/dam/a/130/06ba4e22-a1ba-4046-b822-f55c0e34f130_CUSTOM.jpg",
    "source": "Ticketmaster SP"
-  },
-  {
-   "id": "11d05ea994fb",
-   "title": "Gravação de DVD Alexandre Pires",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-01-27T22:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/gravacao-de-dvd-alexandre-pires/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/11/SITEEU_Miniatura_Alexandre-Pires_27.webp",
-   "source": "Espaço Unimed"
   },
   {
    "id": "ZFIMVHtnMZ17aaZ7",
@@ -283,17 +226,6 @@
    "notime": true
   },
   {
-   "id": "55782687e972",
-   "title": "Simone Mendes",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-01-29T22:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/simone-mendes-2/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/08/EU_MINI_SIMONEM_27.webp",
-   "source": "Espaço Unimed"
-  },
-  {
    "id": "ba605af39129",
    "title": "Fundo de Quintal",
    "category": "Show",
@@ -304,17 +236,6 @@
    "image": "https://casanaturamusical.com.br/wp-content/uploads/2026/11/FUNDO-DE-QUINTAL_site-miniatura-1024x1024.jpg",
    "source": "Casa Natura Musical",
    "notime": true
-  },
-  {
-   "id": "ac5002067e9b",
-   "title": "The Jacksons",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-01-30T22:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/the-jacksons/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/10/EU_MINI_Jackson_26.webp",
-   "source": "Espaço Unimed"
   },
   {
    "id": "5055f5a6cec8",
@@ -468,28 +389,6 @@
    "source": "Tokio Marine Hall"
   },
   {
-   "id": "1738b94f3690",
-   "title": "Belo",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-02-26T22:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/belo-2/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/11/EU_MINI_Belo_27.webp",
-   "source": "Espaço Unimed"
-  },
-  {
-   "id": "a8ebc0052c92",
-   "title": "Fábio Jr.",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-02-27T22:00:00-03:00",
-   "price": null,
-   "url": "https://www.ticket360.com.br/evento/34501/ingressos-para-fabio-jr",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/11/EU_MINI_FabioJr_27.webp",
-   "source": "Espaço Unimed"
-  },
-  {
    "id": "bd67325958fa",
    "title": "Frequências: Jambu + Bad Luv",
    "category": "Show",
@@ -514,17 +413,6 @@
    "notime": true
   },
   {
-   "id": "6d695d4d3e79",
-   "title": "MOTIONLESS IN WHITE",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-03-05T22:00:00-03:00",
-   "price": null,
-   "url": "https://www.ticket360.com.br/evento/34390/ingressos-para-motionless-in-white-the-come-to-latin-america-tour",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/10/SITEEU_Miniatura_Motion_.webp",
-   "source": "Espaço Unimed"
-  },
-  {
    "id": "c9f30290e72f",
    "title": "Oswaldo Montenegro",
    "category": "Show",
@@ -534,17 +422,6 @@
    "url": "https://www.ticketmaster.com.br/event/oswaldo-montenegro-tokio-marine-hall?utm_source=SITE_TMH&utm_campaign=Oswaldo",
    "image": "https://www.tokiomarinehall.com.br/wp-content/uploads/2026/09/destaque_st_oswaldo.jpg",
    "source": "Tokio Marine Hall"
-  },
-  {
-   "id": "633606ce0388",
-   "title": "ARNALDO ANTUNES E ADRIANA CALCANHOTTO",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-03-06T22:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/arnaldo-antunes-e-adriana-calcanhoto/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/09/EU_MINI_Arnaldo.webp",
-   "source": "Espaço Unimed"
   },
   {
    "id": "ZFIMVHtnMZ17a3uZ",
@@ -558,17 +435,6 @@
    "source": "Ticketmaster SP"
   },
   {
-   "id": "38e51f085132",
-   "title": "Ballet de Kiev",
-   "category": "Dança",
-   "venue": "Espaço Unimed",
-   "start": "2027-03-07T20:00:00-03:00",
-   "price": null,
-   "url": "https://www.ticket360.com.br/evento/34584/ingressos-para-ballet-de-kiev-apresenta-o-lago-dos-cisnes",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/11/SITEEU_Miniatura_BalletKiev.webp",
-   "source": "Espaço Unimed"
-  },
-  {
    "id": "ZFIMVHtnMZ17a4r3",
    "title": "U2: The Greatest Show On Earth World Tour | São Paulo",
    "category": "Show",
@@ -578,17 +444,6 @@
    "url": "https://www.ticketmaster.com.br/event/u2",
    "image": "https://s1.ticketm.net/dam/a/e91/b548f1f2-bcac-4f28-b165-1d06fdc8be91_CUSTOM.jpg",
    "source": "Ticketmaster SP"
-  },
-  {
-   "id": "c1633ade9025",
-   "title": "Menos é Mais",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-03-12T22:30:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/menos-e-mais/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/MINI_Menos_27.webp",
-   "source": "Espaço Unimed"
   },
   {
    "id": "ZFIMVHtnMZ17a4rK",
@@ -611,17 +466,6 @@
    "url": "https://www.ticketmaster.com.br/event/calema-tokio-marine-hall?utm_source=Site_TMH&utm_campaign=Calema",
    "image": "https://www.tokiomarinehall.com.br/wp-content/uploads/2026/10/destaque_st_calema.jpg",
    "source": "Tokio Marine Hall"
-  },
-  {
-   "id": "fdd43f0dbc5d",
-   "title": "Pitty",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-03-13T22:30:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/pitty-3/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/11/EU_MINI_Pitty_27.webp",
-   "source": "Espaço Unimed"
   },
   {
    "id": "ZFIMVHtnMZ17abFk",
@@ -691,37 +535,15 @@
    "source": "Ticketmaster SP"
   },
   {
-   "id": "1cae548c9d43",
-   "title": "Gravação de DVD Rick & Renner Pra Sempre",
+   "id": "0c7ae19265e5",
+   "title": "Flávio Venturini",
    "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-03-24T22:00:00-03:00",
+   "venue": "Tokio Marine Hall",
+   "start": "2027-04-03T21:00:00-03:00",
    "price": null,
-   "url": "https://www.espacounimed.com.br/show/gravacao-de-dvd-rick-renner-pra-sempre/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/11/SITEEU_RickRenner_.webp",
-   "source": "Espaço Unimed"
-  },
-  {
-   "id": "29270b3d773a",
-   "title": "Jungle",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-03-30T21:30:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/jungle/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/05/EU_MINI_Jungle.26.webp",
-   "source": "Espaço Unimed"
-  },
-  {
-   "id": "958bfde65e44",
-   "title": "Raça Negra",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-04-03T22:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/raca-negra-4/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/SITEEU_Miniatura_RN27.webp",
-   "source": "Espaço Unimed"
+   "url": "https://www.ticketmaster.com.br/event/flavio-venturini-e-beto-guedes-tokio-marine-hall?utm_source=SITE_TMH&utm_campaign=Flavio",
+   "image": "https://www.tokiomarinehall.com.br/wp-content/uploads/2026/12/destaque_st_flav27.jpg",
+   "source": "Tokio Marine Hall"
   },
   {
    "id": "ZFIMVHtnMZ17F3_b",
@@ -758,17 +580,6 @@
    "notime": true
   },
   {
-   "id": "27d6887c70d1",
-   "title": "Pixies",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-04-09T21:30:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/pixies/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/08/Miniatura_Pixxies_2026.webp",
-   "source": "Espaço Unimed"
-  },
-  {
    "id": "e0a9222344d3",
    "title": "Ana Gabriel",
    "category": "Show",
@@ -780,17 +591,6 @@
    "source": "Tokio Marine Hall"
   },
   {
-   "id": "f2020bbadfe1",
-   "title": "Luisa Sonza",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-04-10T22:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/luisa-sonza-2/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/11/SITEEU_Miniatura_LuisaSonza27.webp",
-   "source": "Espaço Unimed"
-  },
-  {
    "id": "ZFIMVHtnMZ17af_P",
    "title": "Ana Gabriel | São Paulo",
    "category": "Show",
@@ -800,17 +600,6 @@
    "url": "https://www.ticketmaster.com.br/event/ana-gabriel-sao-paulo",
    "image": "https://s1.ticketm.net/dam/a/b74/d277f911-78a0-44d1-a333-974805054b74_CUSTOM.jpg",
    "source": "Ticketmaster SP"
-  },
-  {
-   "id": "2d8ea49b20be",
-   "title": "Slash",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-04-14T21:00:00-03:00",
-   "price": null,
-   "url": "https://www.eventim.com.br/artist/slash/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/10/EU_MINI_Slash_26.webp",
-   "source": "Espaço Unimed"
   },
   {
    "id": "ZFIMVHtnMZ17aSf8",
@@ -879,61 +668,6 @@
    "source": "Tokio Marine Hall"
   },
   {
-   "id": "eca7c40183fd",
-   "title": "Leonardo",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-04-17T22:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/leonardo-3/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/11/EU_MINI_Leonardo_27.webp",
-   "source": "Espaço Unimed"
-  },
-  {
-   "id": "b1ee364ada6b",
-   "title": "Renato Albani",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-04-18T18:30:00-03:00",
-   "price": null,
-   "url": "https://ingressodigital.com/evento/22721/renato-albani-salve-se-quem-puder",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/09/SITEEU_Miniatura_Albani_13.12.2026.webp",
-   "source": "Espaço Unimed"
-  },
-  {
-   "id": "1e5c9412aa5b",
-   "title": "Milsinho Toque Dez e Netto Brito",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-04-20T22:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/milsinho-toque-dez-e-netto-brito/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/EU_MINI_Toque_27.webp",
-   "source": "Espaço Unimed"
-  },
-  {
-   "id": "01d589347d46",
-   "title": "Revisiting Creedence",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-04-22T21:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/revisiting-creedence/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/SITEEU_Miniatura_Creedence.webp",
-   "source": "Espaço Unimed"
-  },
-  {
-   "id": "46d4d1544f1d",
-   "title": "Os Paralamas do Sucesso",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-05-01T22:00:00-03:00",
-   "price": null,
-   "url": "https://www.ticket360.com.br/evento/34683/ingressos-para-os-paralamas-do-sucesso",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/SITEEU_Miniatura_Paralamas27.webp",
-   "source": "Espaço Unimed"
-  },
-  {
    "id": "b6c8f467608b",
    "title": "Daniel Boaventura",
    "category": "Show",
@@ -967,17 +701,6 @@
    "source": "Ticketmaster SP"
   },
   {
-   "id": "e8cbe6e1b181",
-   "title": "Starship",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-05-13T21:30:00-03:00",
-   "price": null,
-   "url": "https://www.ticketmaster.com.br/event/starship-featuring-mickey-thomas-sao-paulo",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/EU_MINI_Starship_27.webp",
-   "source": "Espaço Unimed"
-  },
-  {
    "id": "b05d8c17572d",
    "title": "Iza",
    "category": "Show",
@@ -987,17 +710,6 @@
    "url": "https://www.ticketmaster.com.br/event/iza-tokio-marine-hall?utm_source=SITE_TMH&utm_campaign=Iza",
    "image": "https://www.tokiomarinehall.com.br/wp-content/uploads/2026/12/destaque_st_Iza.jpg",
    "source": "Tokio Marine Hall"
-  },
-  {
-   "id": "e76ac40a1535",
-   "title": "Zé Ramalho",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-05-29T22:00:00-03:00",
-   "price": null,
-   "url": "https://www.ticket360.com.br/evento/34757/ingressos-para-ze-ramalho-temporada-de-sucessos",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/MINI_ZeRamalho_27.webp",
-   "source": "Espaço Unimed"
   },
   {
    "id": "07ff0e802552",
@@ -1154,17 +866,6 @@
    "source": "Ticketmaster SP"
   },
   {
-   "id": "e76a25d43115",
-   "title": "Hilary Duff",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-08-13T21:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/hilary-duff/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/09/EU_MINI_Hilary_26.webp",
-   "source": "Espaço Unimed"
-  },
-  {
    "id": "ZFIMVHtnMZ17aabU",
    "title": "Hilary Duff: the lucky me tour",
    "category": "Show",
@@ -1174,17 +875,6 @@
    "url": "https://www.ticketmaster.com.br/event/vg-hilary-duff",
    "image": "https://s1.ticketm.net/dam/a/79d/8bcf830c-6388-4fad-b488-75ade6e3179d_CUSTOM.jpg",
    "source": "Ticketmaster SP"
-  },
-  {
-   "id": "ea25bfd46009",
-   "title": "Hilary Duff",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-08-14T21:00:00-03:00",
-   "price": null,
-   "url": "https://www.ticketmaster.com.br/event/vg-hilary-duff-data-extra",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/09/EU_MINI_Hilary_26.webp",
-   "source": "Espaço Unimed"
   },
   {
    "id": "ZFIMVHtnMZ17aobV",
@@ -1251,17 +941,6 @@
    "url": "https://www.ticketmaster.com.br/event/vg-sandy-e-junior-morumbis",
    "image": "https://s1.ticketm.net/dam/a/270/fc6ac789-2240-442d-b4b9-a998e9946270_1131881_CUSTOM.jpg",
    "source": "Ticketmaster SP"
-  },
-  {
-   "id": "ef9dea4a4cc3",
-   "title": "Stewart Copeland",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2027-10-14T21:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/stewart-copeland/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/12/EU_MINI_SC_27.webp",
-   "source": "Espaço Unimed"
   },
   {
    "id": "ZFIMVHtnMZauQt",
