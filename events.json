@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:02:55.449893+00:00",
+ "updated": "2026-12-21T00:11:59.358539+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -13,63 +13,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2027-01-23T12:00:00-03:00"
-  },
-  {
-   "id": "930532ddd162",
-   "title": "Corpo Sonoro",
-   "category": "Música",
-   "venue": "Theatro Municipal",
-   "start": "2026-12-20T12:00:00-03:00",
-   "price": null,
-   "url": "https://theatromunicipal.org.br/eventos/corpo-sonoro/",
-   "image": null,
-   "source": "Theatro Municipal SP",
-   "notime": true
-  },
-  {
-   "id": "84c8c56abbc5",
-   "title": "Gato Galáctico",
-   "category": "Show",
-   "venue": "Tokio Marine Hall",
-   "start": "2026-12-20T17:00:00-03:00",
-   "price": null,
-   "url": "https://www.ticketmaster.com.br/event/gato-galactico-especial-de-natal-tokio-marine-hall?utm_source=SITE_TMH&utm_campaign=GatoGal",
-   "image": "https://www.tokiomarinehall.com.br/wp-content/uploads/2026/08/destaque_st_gatoDez.jpg",
-   "source": "Tokio Marine Hall"
-  },
-  {
-   "id": "bd0db4793b99",
-   "title": "MILES DAVIS &#8211; 100 ANOS",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-20T19:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/miles-davis-100-anos/",
-   "end": "2026-12-20T20:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_BepopBossa-1.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "d4c4d20f4356",
-   "title": "Carol Biazin",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2026-12-20T20:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/carol-biazin/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/08/Miniatura_CB_2026.webp",
-   "source": "Espaço Unimed"
-  },
-  {
-   "id": "ZFIMVHtnMZ17av0J",
-   "title": "Gato Galactico - Especial de Natal | Tokio Marine Hall",
-   "category": "Teatro",
-   "venue": "Tokio Marine Hall",
-   "start": "2026-12-20T20:00:00Z",
-   "price": null,
-   "url": "https://www.ticketmaster.com.br/event/gato-galactico-especial-de-natal-tokio-marine-hall",
-   "image": "https://s1.ticketm.net/dam/c/07d/fda8c807-42eb-4b81-9f16-f3a8367e107d_106371_CUSTOM.jpg",
-   "source": "Ticketmaster SP"
   },
   {
    "id": "573103fa19d7",
@@ -152,6 +95,18 @@
    "url": "https://bluenotesp.com/shows/divas-do-jazz-por-indiana-nomma/",
    "end": "2027-01-06T21:30:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Divas-1.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "ae41a2cd80fa",
+   "title": "RUSH ONTEM HOJE E AMANHÃ",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2027-01-06T22:30:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/rush-ontem-hoje-e-amanha/",
+   "end": "2027-01-07T00:00:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Rush.webp",
    "source": "Blue Note SP"
   },
   {
