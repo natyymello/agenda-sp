@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:18:12.570559+00:00",
+ "updated": "2026-12-24T01:10:15.328517+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -13,41 +13,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2027-01-23T12:00:00-03:00"
-  },
-  {
-   "id": "573103fa19d7",
-   "title": "THE CHRISTMAS JAZZ BIG BAND",
-   "category": "Música",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-23T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/the-christmas-jazz-big-band/",
-   "end": "2026-12-23T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Christmas.webp",
-   "source": "Blue Note SP"
-  },
-  {
-   "id": "1ce73e58561c",
-   "title": "Livinho",
-   "category": "Show",
-   "venue": "Espaço Unimed",
-   "start": "2026-12-23T21:00:00-03:00",
-   "price": null,
-   "url": "https://www.espacounimed.com.br/show/livinho/",
-   "image": "https://www.espacounimed.com.br/wp-content/uploads/2026/08/Miniatura_livinho_2026.webp",
-   "source": "Espaço Unimed"
-  },
-  {
-   "id": "6a33ca8a5a12",
-   "title": "THE CHRISTMAS JAZZ BIG BAND",
-   "category": "Música",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-23T22:30:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/the-christmas-jazz-big-band/",
-   "end": "2026-12-24T00:00:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/10/08-Site-Blue-Note-SP-400x480px_Christmas.webp",
-   "source": "Blue Note SP"
   },
   {
    "id": "7b50f0ac8b71",
@@ -107,6 +72,18 @@
    "url": "https://bluenotesp.com/shows/rush-ontem-hoje-e-amanha/",
    "end": "2027-01-07T00:00:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/12/08-Site-Blue-Note-SP-400x480px_Rush.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "6d5e47a1455d",
+   "title": "JAY VAQUER",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2027-01-07T20:00:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/jay-vaquer/",
+   "end": "2027-01-07T21:30:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_JayVaquer.webp",
    "source": "Blue Note SP"
   },
   {
