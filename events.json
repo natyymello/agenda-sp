@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-27T00:22:58.863068+00:00",
+ "updated": "2026-12-27T15:51:36.641063+00:00",
  "events": [
+  {
+   "id": "10f601a135eb",
+   "title": "Exposição “Memórias em Cena: Pérolas de Naum no Municipal”",
+   "category": "Teatro",
+   "venue": "Theatro Municipal",
+   "start": "2026-10-24T12:00:00-03:00",
+   "price": "Grátis",
+   "url": "https://theatromunicipal.org.br/eventos/exposicao-memorias-em-cena-perolas-de-naum-no-municipal/",
+   "image": null,
+   "source": "Theatro Municipal SP",
+   "notime": true,
+   "end": "2027-01-23T12:00:00-03:00"
+  },
   {
    "id": "7b50f0ac8b71",
    "title": "RÉVEILLON 2027",
