@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:58:41.855099+00:00",
+ "updated": "2027-01-01T01:47:55.140069+00:00",
  "events": [
   {
    "id": "10f601a135eb",
@@ -13,18 +13,6 @@
    "source": "Theatro Municipal SP",
    "notime": true,
    "end": "2027-01-23T12:00:00-03:00"
-  },
-  {
-   "id": "7b50f0ac8b71",
-   "title": "RÉVEILLON 2027",
-   "category": "Show",
-   "venue": "Blue Note São Paulo",
-   "start": "2026-12-31T20:00:00-03:00",
-   "price": null,
-   "url": "https://bluenotesp.com/shows/reveillon-2027/",
-   "end": "2026-12-31T21:30:00-03:00",
-   "image": "https://bluenotesp.com/wp-content/uploads/2026/09/12-Site-Blue-Note-SP-400x480px_Reveillon01.webp",
-   "source": "Blue Note SP"
   },
   {
    "id": "d7577e427041",
@@ -84,6 +72,18 @@
    "url": "https://bluenotesp.com/shows/jay-vaquer/",
    "end": "2027-01-07T21:30:00-03:00",
    "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_JayVaquer.webp",
+   "source": "Blue Note SP"
+  },
+  {
+   "id": "4b345a5176da",
+   "title": "GEORGE MICHAEL TRIBUTE",
+   "category": "Show",
+   "venue": "Blue Note São Paulo",
+   "start": "2027-01-07T22:30:00-03:00",
+   "price": null,
+   "url": "https://bluenotesp.com/shows/george-michael-tribute/",
+   "end": "2027-01-08T00:00:00-03:00",
+   "image": "https://bluenotesp.com/wp-content/uploads/2026/11/08-Site-Blue-Note-SP-400x480px_GeoMichael.webp",
    "source": "Blue Note SP"
   },
   {
